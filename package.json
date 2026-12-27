@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.19.2"},"description":"KaamSetu Prayagraj Admin Panel — Express static + vanilla JS (no build step)","main":"server.js","name":"kaamsetu-admin","scripts":{"dev":"node --watch server.js","start":"node server.js"},"version":"1.0.0"}
