@@ -317,7 +317,7 @@
     var today = new Date().toLocaleDateString('hi-IN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
     app.innerHTML =
       '<div class="layout"><aside class="sidebar">' +
-        '<div class="logo"><div class="logomark">K</div><div><div class="logoname">Kaam<span>Setu</span></div>' +
+        '<div class="logo"><img class="logomark" src="logo.png" alt="KaamSetu logo"><div><div class="logoname">Kaam<span>Setu</span></div>' +
         '<div class="logosub">PRAYAGRAJ</div></div></div>' +
         '<div class="side-label">OPERATIONS</div><nav class="side-nav">' + nav + '</nav>' +
         '<div class="side-foot"><div class="admin-chip"><div class="avatar">A</div>' +
@@ -352,7 +352,7 @@
 
   function loginView() {
     return '<div class="login-wrap">' +
-      '<div class="login-left"><div class="logo"><div class="logomark">K</div><div>' +
+      '<div class="login-left"><div class="logo"><img class="logomark" src="logo.png" alt="KaamSetu logo"><div>' +
       '<div class="logoname">Kaam<span>Setu</span></div><div class="logosub">PRAYAGRAJ</div></div></div>' +
       '<div class="login-tag">काम मिलेगा,<br><span>रोज़गार बढ़ेगा।</span></div>' +
       '<div class="login-sub">KaamSetu Operations Panel — Prayagraj ke workers, customers, bookings aur payments ek hi jagah se manage karein.</div>' +
@@ -360,7 +360,7 @@
       '<div><b>6</b><span>Work categories</span></div><div><b>Real-time</b><span>Jobs, quotes, chat</span></div></div>' +
       '<div class="login-areas">Civil Lines • Naini • Jhunsi • Katra • George Town • Kareli • Dhoomanganj • Phaphamau</div></div>' +
       '<div class="login-right"><form class="login-card" onsubmit="return App.login(event)">' +
-      '<div class="logo"><div class="logomark">K</div><div><div class="logoname" style="font-size:20px">Kaam<span>Setu</span></div>' +
+      '<div class="logo"><img class="logomark" src="logo.png" alt="KaamSetu logo"><div><div class="logoname" style="font-size:20px">Kaam<span>Setu</span></div>' +
       '<div class="logosub">ADMIN PANEL</div></div></div>' +
       '<h2 style="font-size:21px;font-weight:900;color:var(--indigo);margin-top:22px">Admin Login</h2>' +
       '<div style="font-size:13px;color:var(--muted);margin-top:4px">Sirf KaamSetu team ke liye. Role-based access.</div>' +

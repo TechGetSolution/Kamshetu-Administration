@@ -173,3 +173,5 @@ table.tbl{width:100%;border-collapse:collapse;font-size:13px;min-width:560px}
   .form-grid{grid-template-columns:1fr}
   .topbar h1{font-size:19px}
 }
+
+img.logomark{object-fit:cover;padding:0}
